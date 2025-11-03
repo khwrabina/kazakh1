@@ -1,0 +1,41 @@
+body {
+  font-family: "Balsamiq Sans", sans-serif;
+  font-weight: 700;
+  padding: 0px 250px 100px 250px;
+  font-size: 30px;
+}
+nav {
+  display: flex;
+  text-align: center;
+  place-items: center;
+  justify-content: space-between;
+}
+ul {
+  list-style: none; /* без точек */
+  display: flex; /* горизонтально */
+  justify-content: center; /* можно space-between, если хочешь по краям */
+  gap: 30px; /* расстояние между пунктами */
+  margin: 0;
+  padding: 0;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-family: "Balsamiq Sans", sans-serif;
+  font-weight: 700;
+  transition: color 0.3s;
+}
+.section {
+  display: flex;
+  justify-content: space-between;
+}
+section {
+  height: 500px;
+  padding: 100px 0px 0px 0px;
+}
+h1 {
+  color: #cf4239;
+}
+.me {
+  padding-top: 70px;
+}
